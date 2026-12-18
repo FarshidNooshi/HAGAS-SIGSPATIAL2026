@@ -9,7 +9,9 @@
 </p>
 
 <p align="center">
-  Paper (coming soon)
+  <a href="https://par.nsf.gov/servlets/purl/10716354">Paper (PDF)</a>
+  &nbsp;|&nbsp;
+  <a href="https://doi.org/10.1145/3841645.3844205">ACM DL</a>
   &nbsp;|&nbsp;
   <a href="https://arxiv.org/abs/2507.20377">Workshop Version (UrbComp 2025)</a>
 </p>
@@ -43,25 +45,12 @@ state-of-the-art approaches.
 
 ## Abstract
 
-Spatio-temporal allocation of urban shared mobility resources (e.g., shared
-bikes, e-scooters, and ride-hailing vehicles) is crucial for balancing mobility
-demand (e.g., bike or e-scooter pick-ups) and supply (e.g., available bikes or
-scooters) in spacious, urban environments. We present HAGAS, a multi-agent
-reinforcement learning (MARL) framework that enables *hierarchical*, *adaptive*,
-and *scalable* policy sharing for city-scale mobility resource allocation.
-HAGAS particularly focuses on addressing two important research challenges:
-(1) global-local adaptability, i.e., how to adjust parameter sharing of agent
-policy (e.g., shared distribution decision strategies of bikes across
-geospatial regions that are treated as *agents*) as regional mobility patterns
-change or drift over time, while preserving local specialization; and
-(2) global-local scalability, i.e., how to coordinate many agents in spacious
-urban spaces without training and maintaining individual policy for different
-regions.
-
-To address these challenges, HAGAS adopts a global-local hierarchical structure
-across a trunk network and heads: a shared backbone trunk network learns the
-global, city-level mobility patterns, while the light-weight policy heads
-enable local, group-level specialization, and the two are co-learned. To
+We present HAGAS, a multi-agent reinforcement learning (MARL) framework that
+enables *hierarchical*, *adaptive*, and *scalable* policy sharing for city-scale
+mobility resource allocation. HAGAS adopts a global-local hierarchical
+structure across a trunk network and heads: a shared backbone trunk network
+learns the global, city-level mobility patterns, while the light-weight policy
+heads enable local, group-level specialization, and the two are co-learned. To
 adaptively decide when and how to share the policy heads, HAGAS transforms and
 learns each agent's experience based on its trajectory embeddings, i.e., a
 vector representation of its recent state-action-reward evolution, and performs
@@ -90,8 +79,12 @@ If you find this work useful, please cite our paper:
 @inproceedings{nooshi2026hagas,
   title={Hierarchically-Adaptive Global-Local Grouping for Multi-Agent Reinforcement Learning in Urban Mobility Resource Rebalancing},
   author={Nooshi, Farshid and He, Suining},
-  booktitle={Proceedings of the 34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems},
-  year={2026}
+  booktitle={Proceedings of the 34th ACM International Conference on Advances in Geographic Information Systems},
+  series={SIGSPATIAL '26},
+  year={2026},
+  publisher={ACM},
+  address={Riverside, CA, USA},
+  doi={10.1145/3841645.3844205}
 }
 ```
 
